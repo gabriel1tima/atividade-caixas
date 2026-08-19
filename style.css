@@ -1,0 +1,45 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    display: inline-block;
+    border: 2px solid black ;
+    padding: 20px;
+    padding-inline: 20px;
+    margin-bottom: 15px;
+    
+}
+
+h1 {
+    margin-bottom: 30px;
+}
+
+li {
+    display: inline-block;
+    border: 2px solid black;
+    margin-bottom: 30px;
+    width: 200px;
+    height: 200px;
+    text-align: left;
+}
+
+h2 {
+    margin-bottom: 30px;
+}
+span {
+    display: inline-block;
+    border: 2px solid black;
+}
+
+p {
+    margin-bottom: 20px;
+}
+
+div {
+    padding: 20px;
+    border: 2px solid black;
+}
+
